@@ -1,0 +1,32 @@
+@use "mixins";
+@use "variables";
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: variables.$primary-color;
+  padding: 20px;
+  a {
+    text-decoration: none;
+
+    h2 {
+      color: variables.$secondary-color;
+    }
+  }
+}
+
+main {
+  padding: 200px;
+  .hero {
+    @include mixins.flex-center(column);
+    gap: 20px;
+
+    button {
+      @include mixins.button-style;
+    }
+  }
+}

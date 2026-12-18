@@ -1,0 +1,39 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: red;
+  padding: 20px;
+}
+header a {
+  text-decoration: none;
+}
+header a h2 {
+  color: white;
+}
+
+main {
+  padding: 200px;
+}
+main .hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+main .hero button {
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 15px;
+}
+main .hero button:hover {
+  cursor: pointer;
+  filter: brightness(80%);
+  transition: 0.2s;
+}/*# sourceMappingURL=style.css.map */
